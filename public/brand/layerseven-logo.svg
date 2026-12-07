@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64"><g><rect width="64" height="64" rx="14" fill="#3a35b8"/>
+  <path d="M32 11l21 11-21 11-21-11z" fill="#ffffff"/>
+  <path d="M11 32l21 11 21-11" fill="none" stroke="#cfcdfb" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11 42l21 11 21-11" fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#181832">LayerSeven TV</text></svg>
